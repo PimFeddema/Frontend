@@ -1,0 +1,261 @@
+# Procesverslag
+Markdown is een simpele manier om HTML te schrijven.  
+Markdown cheat cheet: [Hulp bij het schrijven van Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+Nb. De standaardstructuur en de spartaanse opmaak van de README.md zijn helemaal prima. Het gaat om de inhoud van je procesverslag. Besteedt de tijd voor pracht en praal aan je website.
+
+Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard open zetten. Fijn om dat steeds voor de relevante stuk(ken) te doen.
+
+
+
+
+
+## Jij
+
+<details open>
+  <summary>uitwerken voor kick-off werkgroep</summary>
+
+  ### Auteur:
+ Pim Feddema
+
+  #### Je startniveau:
+  Blauw (kies uit zwart, rood óf blauw)
+
+  #### Je focus:
+  Surface plane 
+
+</details>
+
+
+
+
+
+## Je website
+
+<details open>
+  <summary>uitwerken voor kick-off werkgroep</summary>
+
+  ### Je opdracht:
+  https://www.ajax.nl
+
+  #### Screenshot(s) van de eerste pagina (small screen): 
+
+![alt text](<Scherm­afbeelding 2025-11-12 om 11.05.00.png>)
+![alt text](<Scherm­afbeelding 2025-11-12 om 11.04.46.png>)
+
+
+
+  hier de naam van de pagina  
+  <img src="Scherm­afbeelding 2025-11-19 om 14.14.43.png" width="375px" alt="homepagina">
+
+
+  #### Screenshot(s) van de tweede pagina (small screen):
+  hier de naam van de pagina  
+  <img src="Scherm­afbeelding 2025-11-19 om 14.15.42.png" width="375px" alt="Team 1 pagina">
+ 
+</details>
+
+
+
+## Toegankelijkheidstest 1/2 (week 1)
+
+<details>
+  <summary>uitwerken na test in 2<sup>e</sup> werkgroep</summary>
+
+  ### Bevindingen
+  Lijst met je bevindingen die in de test naar voren kwamen:
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.18.25.png>)
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.18.54.png>)
+
+
+
+</details>
+
+
+
+## Breakdownschets (week 1)
+
+<details>
+  <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
+
+  ### de hele pagina: 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.14.43.png>)
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.21.37.png>) 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.21.44.png>) 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.21.51.png>)
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.21.58.png>) 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.22.04.png>) 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.22.12.png>) 
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.22.25.png>)
+
+
+
+  ### dynamisch deel (bijv menu): 
+  <img src="Scherm­afbeelding 2025-11-19 om 14.24.23.png" width="375px" alt="breakdown van een dynamisch deel">
+
+  ### wellicht nog een dynamisch deel (bijv filter): 
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
+
+</details>
+
+
+
+
+## Voortgang 1 (week 2)
+
+<details>
+  <summary>uitwerken voor 1<sup>e</sup> voortgang</summary>
+
+  ### Stand van zaken
+  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+
+  Ik ben deze week bezig met de header. Dat ging wel prima moet alleen nog wel de icoontjes goed stylen. Wilden ook een begin maken met het hamburger menu maar dat is wel lastig wil dat einde van de week wel af hebben.
+
+![alt text](<Scherm­afbeelding 2025-11-19 om 14.26.46.png>)
+
+
+
+
+  ### Agenda voor meeting
+  samen met je groepje opstellen
+
+  | student 1      | student 2          | student 3    | student 4        |
+  | ---            | ---                | ---          | ---              |
+  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
+  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
+  | ...            | ...                | ...          | ...              |
+
+
+  ### Verslag van meeting
+  hier na afloop snel de uitkomsten van de meeting vastleggen
+
+  - punt 1
+  - punt 2
+  - nog een punt
+  - ...
+
+</details>
+
+
+
+
+
+## Voortgang 2 (week 3)
+
+<details>
+  <summary>uitwerken voor 2<sup>e</sup> voortgang</summary>
+
+  ### Stand van zaken
+  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+
+
+  ### Agenda voor meeting
+  samen met je groepje opstellen
+
+  | student 1      | student 2          | student 3    | student 4        |
+  | ---            | ---                | ---          | ---              |
+  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
+  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
+  | ...            | ...                | ...          | ...              |
+
+
+  ### Verslag van meeting
+  hier na afloop snel de uitkomsten van de meeting vastleggen
+
+  - punt 1
+  - punt 2
+  - nog een punt
+- ...
+
+</details>
+
+
+
+
+
+## Toegankelijkheidstest 2/2 (week 4)
+
+<details>
+  <summary>uitwerken na test in 9<sup>e</sup> werkgroep</summary>
+
+  ### Bevindingen
+  Lijst met je bevindingen die in de test naar voren kwamen (geef ook aan wat er verbeterd is):
+
+</details>
+
+
+
+
+
+## Voortgang 3 (week 4)
+
+<details>
+  <summary>uitwerken voor 3<sup>e</sup> voortgang</summary>
+
+  ### Stand van zaken
+  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+
+
+  ### Agenda voor meeting
+  samen met je groepje opstellen
+
+  | student 1      | student 2          | student 3    | student 4        |
+  | ---            | ---                | ---          | ---              |
+  | dit bespreken  | en dit             | en ik dit    | en dan ik dat    |
+  | en dat ook nog | dit als er tijd is | nog een punt | dit wil ik zeker |
+  | ...            | ...                | ...          | ...              |
+
+
+  ### Verslag van meeting
+  hier na afloop snel de uitkomsten van de meeting vastleggen
+
+  - punt 1
+  - punt 2
+  - nog een punt
+  - ...
+
+</details>
+
+
+
+
+
+## Eindgesprek (week 5)
+
+<details>
+  <summary>uitwerken voor eindgesprek</summary>
+
+  ### Je uitkomst - karakteristiek screenshots:
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="uitomst opdracht 1">
+
+
+  ### Dit ging goed/Heb ik geleerd: 
+  Korte omschrijving met plaatjes
+
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="top">
+
+
+  ### Dit was lastig/Is niet gelukt:
+  Korte omschrijving met plaatjes
+
+  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="bummer">
+</details>
+
+
+
+
+
+## Bronnenlijst
+
+<details open>
+  <summary>continu bijhouden terwijl je werkt</summary>
+
+  Nb. Wees specifiek ('css-tricks' als bron is bijv. niet specifiek genoeg). 
+  Nb. ChatGpT en andere AI horen er ook bij.
+  Nb. Vermeld de bronnen ook in je code.
+
+  1. bron 1
+  2. bron 2
+  3. ...
+
+</details>

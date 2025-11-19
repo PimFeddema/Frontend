@@ -1,0 +1,136 @@
+/**************/
+/* CSS REMEDY */
+/**************/
+*, *::after, *::before {
+  box-sizing:border-box;  
+}
+
+
+
+
+
+
+/*********************/
+/* CUSTOM PROPERTIES */
+/*********************/
+:root {
+	/* startje */
+	--color-text:#111;
+	--color-background:#eee;
+}
+
+
+
+
+
+/****************/
+/* JOUW STYLING */
+/****************/
+
+
+
+
+body {
+	margin: 0;
+	padding: 0;
+  }
+  
+
+header {
+
+	background-image: url(../images/Achtergrondmenu.png);
+	background-size: cover;
+	align-items: center;
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+
+}
+
+header > img {
+	margin: 10px; 
+	margin-left: 20px;
+	height: 65px;   
+	width: auto;    /* zodat hij niet vervormt */
+  }
+  
+header > button {
+
+	height: 40px;
+	margin: 10px;
+	width: auto;
+
+}
+
+#hamburgermenu {
+	font-size: 30px;
+	width: 45px;
+	height: 45px;
+	border-radius: 50%;
+	background-color: white;
+}
+
+
+.zoekicon {
+    font-size: 30px;
+	width: 45px;
+	height: 45px;
+	border-radius: 50%;
+	background-color: white;
+   
+}
+
+.rotated {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+.knoppen {
+	display: flex;
+	gap: 10px;       
+	margin-right: 20px;
+}
+
+
+main {
+    position: relative;     
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+main img {
+    width: 95%;
+    height: auto;
+    display: block;          
+}
+
+
+.tekst-overlay {
+    position: absolute;            
+   	right: 32%;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+	margin-top: 1%;
+    
+}
+
+
+.tekst-overlay span {
+    display: block;           
+    line-height: 1.2;        
+
+}
+
+.lees-meer {
+    position: absolute;
+    bottom: 50px;           
+    left: 10%;         
+    padding: 10px 15px;
+    background-color: white;
+    border: none;
+	font-size: 15px;
+    font-weight: bold;
+}
+
